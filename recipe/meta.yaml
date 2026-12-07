@@ -1,6 +1,6 @@
 {% set name = "perl-mojolicious" %}
-{% set version = "9.51" %}
-{% set sha256 = "f163fde284227052fef867cfc83383c7dd3b7549f96def34ce6cecd89cdbbc3e" %}
+{% set version = "9.55" %}
+{% set sha256 = "08678a2b6d06ca6a57875c6163c0f85382ab0413f0f28debdcdabb4de84ed0a2" %}
 
 package:
   name: {{ name }}
